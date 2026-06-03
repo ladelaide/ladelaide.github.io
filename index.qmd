@@ -1,19 +1,29 @@
 ---
 title: "Lucie Adélaïde"
+pagetitle: "Lucie Adélaïde"
+subtitle: "PharmD, PhD"
 image: images/photo.png
 about:
-  template: jolla
-  image-shape: round
-  image-width: 17em
+  template: solana
+  image-shape: rectangle
+  image-width: 15em
+  id: hero-heading
   links:
-    - icon: LinkedIn
+    - icon: linkedin 
       href: https://www.linkedin.com/in/lucie-adélaïde-1b8445137/
+      target: _blank
+    - text: "{{< fa brands orcid >}}" 
+      href: https://orcid.org/0000-0002-7342-2103
+    - text: "{{< fa brands google-scholar >}}"
+      href: https://scholar.google.com/citations?user=B4w03eIAAAAJ&hl=fr
+      
+html:
+  page-layout: full
 ---
 
-This is a Quarto website.
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+::: {#hero-heading}
+<p style="font-size:1.15rem;"> **Climate epidemiology** </p>
 
-```{r}
-1 + 1
-```
+I am a pharmacist and epidemiologist interested in how **climate change** and **social inequalities** shape **people’s health** in mainland France and the French overseas territories.
+:::

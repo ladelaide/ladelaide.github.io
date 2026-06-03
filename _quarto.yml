@@ -1,23 +1,32 @@
 project:
   type: website
-
+  output-dir: docs
+  
 website:
   title: "Lucie Adélaïde"
+  favicon: images/logo2.png
   navbar:
-    left:
+    logo: images/logo2.png
+    right:
       - href: index.qmd
         text: Home
-      - about.qmd
-      - cv.qmd
+      - href: about.qmd
+        text: About
+      - href: publications.qmd
+        text: Publications
+  page-footer:
+    background: light 
+
+lang: en
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
-    css: styles.css
+    theme: 
+       light: 
+         - cosmo
+         - styles.scss
+    mainfont: Cormorant Garamond
     toc: true
     page-layout: full
 
 editor: visual
-

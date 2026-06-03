@@ -1,0 +1,15 @@
+---
+title: "The costs of heatwaves"
+description: " "
+date: 05-29-2026
+categories: [Heat]
+image: image.jpg
+draft: false
+bibliography: references.bib
+---
+  
+### The health cost of heatwaves
+  
+This study estimated the health and economic impacts of heat waves in France between 2015 and 2019. It found substantial excess mortality, morbidity, and reduced well-being during heat waves, leading to significant health service use and loss of quality of life. Overall, the total economic burden was estimated at €25.5 billion, with the vast majority attributable to premature deaths. [@adelaide2022a]
+
+An extension of this study estimated the health-related economic burden of heatwaves in France over the period 1974–2020, combining mortality, morbidity, and loss of well-being. It found that the monetary value of heatwave-attributable mortality alone reached €143 billion (2017 euros), with higher costs during major heatwave years such as 2003, 2006, and 2015–2020. Loss of well-being accounted for an additional €13 billion, while morbidity represented a relatively small share (€31 million over 2015–2020), confirming that mortality is by far the main driver of the overall burden. [@adelaide2022b]

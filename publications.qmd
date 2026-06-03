@@ -1,0 +1,20 @@
+---
+title: "Publications"
+author: ""
+comments: false
+citation: false
+description: |
+  This page brings together the studies I’ve led or contributed to. Feel free to take a look around!
+listing: 
+  contents: publications # this name must match the name of the folder you created in step #1; here, all Quarto docs in the `posts` directory will be included on your listing page
+  type: grid # or `default` or `table`; each type has its own set of yaml options to include
+  fields: [title, subtitle, categories, date, image]
+  sort: false
+  filter-ui: false
+  image-align: left
+  image-height: 100%
+format: 
+  html: 
+    page-layout: full
+title-block-banner: false
+---

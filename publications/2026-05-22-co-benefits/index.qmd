@@ -1,0 +1,13 @@
+---
+title: "Health co-benefits"
+description: " "
+date: 05-22-2026
+categories: [Co-benefits, Mitigation]
+image: image.jpg
+draft: false
+bibliography: references.bib
+---
+
+### Climate action and health: Same urgency, shared benefits
+
+This note highlights the health co-benefits of climate mitigation policies in order to inform public decision-making and support the identification of the most impactful policy levers. Beyond reducing greenhouse gas emissions, climate mitigation policies in sectors such as transport, housing, agriculture, and industry can also generate important health co-benefits, often visible in the short term. When designed with equity in mind, these policies can help reduce social health inequalities, strengthen public support for climate action, and accelerate the transition toward healthier societies. [@adelaide2026b]

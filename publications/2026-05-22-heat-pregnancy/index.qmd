@@ -1,0 +1,21 @@
+---
+title: "Heat & pregnancy"
+description: " "
+date: 05-22-2026
+categories: [Heat, Pregnancy]
+image: image.jpg
+draft: false
+bibliography: references.bib
+---
+
+### Heat exposure during pregnancy and low birth weight 
+We conducted a study on nearly 21,000 pregnant women in France and found that exposure to heat during early pregnancy was associated with lower birth weight in newborns. We also found that this effect could be amplified by environmental and social factors such as air pollution, lack of vegetation, and socioeconomic deprivation. These findings highlight the need to better protect pregnant women from the health effects of climate change.[@adelaide2026a]
+
+Find out more in my [thesis](https://theses.hal.science/tel-05412403).
+
+---
+
+### Do environmental and social inequalities amplify heat exposure in pregnant women?
+This study examined heat exposure among over 12,000 pregnant women in France and its relationship with air pollution, lack of vegetation, and socioeconomic context. We found that co-exposure to heat, pollution, and low green space is common, and that about one-third of women experience high levels of heat exposure. Overall, heat exposure during pregnancy appears to be widespread across social groups, highlighting the need for universal protective measures during heat events.[@adelaide2025]
+
+Find out more in my [thesis](https://theses.hal.science/tel-05412403).

@@ -1,9 +1,21 @@
 ---
-title: "About"
+title: "Lucie Adélaïde"
+subtitle: "Pharmacist and epidemiologist"
+image: images/photo-round.png
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: rectangle
+  
 ---
+::: {#hero-heading}
 
-About this site
+I work on projects exploring the relationships between **climate change**, **air pollution** and **health**.
 
-```{r}
-1 + 1
-```
+My research focuses on the **health impacts of climate change** and the **co-benefits of climate mitigation policies**. I approach these questions with a focus on decision-making, environmental justice and vulnerable populations, such as pregnant women.
+
+I also care about making research accessible and useful beyond academia and translating evidence into actionable recommendations for decision-makers.
+
+Beyond epidemiological methods, I have used a variety of approaches such as quantitative health impact assessments, geographic information system and economic evaluation.
+:::
+
