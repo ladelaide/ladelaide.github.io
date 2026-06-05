@@ -10,6 +10,6 @@ bibliography: references.bib
 
 ### Environmental inequalities in France
 
-This study mapped exposure to heat, air pollution, and lack of vegetation across continental France between 2000 and 2018, identifying areas where these environmental risks overlap. It found that heat exposure has increased in recent years, while most urban areas still exceed 2021 WHO air quality guidelines. The results also show that socially deprived urban areas are more likely to face multiple environmental exposures, highlighting important environmental inequalities.[@adelaide2024]
+This study mapped overexposure to heat, air pollution, and lack of vegetation across continental France between 2000 and 2018, identifying areas where these environmental risks overlap. We found that heat exposure has increased in recent years, while most urban areas still exceed 2021 WHO air quality guidelines. The results also show that socially deprived urban areas are more likely to face multiple environmental exposures, highlighting environmental inequalities.[@adelaide2024]
 
 Find out more in my [thesis](https://theses.hal.science/tel-05412403).

@@ -7,7 +7,7 @@ image: image.jpg
 draft: false
 bibliography: references.bib
 ---
-  
+
 ### Cleaner air due to Covid-19 lockdown and measurable health gains
-  
+
 This study examined how the Covid-19 lockdown in France temporarily improved air quality by reducing traffic and other activities. The resulting decrease in air pollution was associated with thousands of postponed deaths, mainly due to reduced long-term exposure to fine particles and nitrogen dioxide. These findings highlight the major health benefits that ambitious air pollution reduction policies could deliver in the long term. [@adelaide2021]

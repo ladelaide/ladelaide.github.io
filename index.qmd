@@ -12,7 +12,7 @@ about:
     - icon: linkedin 
       href: https://www.linkedin.com/in/lucie-adélaïde-1b8445137/
       target: _blank
-    - text: "{{< fa brands orcid >}}" 
+    - text: "{{< fa brands orcid >}}"
       href: https://orcid.org/0000-0002-7342-2103
     - text: "{{< fa brands google-scholar >}}"
       href: https://scholar.google.com/citations?user=B4w03eIAAAAJ&hl=fr
@@ -21,9 +21,12 @@ html:
   page-layout: full
 ---
 
-
 ::: {#hero-heading}
-<p style="font-size:1.15rem;"> **Climate epidemiology** </p>
+<p style="font-size:1.15rem;">
+
+**Climate epidemiology**
+
+</p>
 
 I am a pharmacist and epidemiologist interested in how **climate change** and **social inequalities** shape **people’s health** in mainland France and the French overseas territories.
 :::
